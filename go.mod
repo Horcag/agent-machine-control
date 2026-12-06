@@ -3,9 +3,9 @@ module github.com/Horcag/agent-machine-control
 go 1.26.6
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
-	golang.org/x/crypto v0.57.0
-	golang.org/x/sys v0.48.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
+	golang.org/x/crypto v0.59.0
+	golang.org/x/sys v0.50.0
 )
 
 require (
